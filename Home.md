@@ -1,4 +1,4 @@
-# nysol-view rubygems
+# nysol-fumi rubygems
 
 ### SIMPLE INSTALL
 
